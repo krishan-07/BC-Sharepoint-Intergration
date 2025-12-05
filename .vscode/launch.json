@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Microsoft cloud sandbox",
+      "request": "launch",
+      "type": "al",
+      "tenant": "34d3ce9a-5589-49a4-aade-7df9fd9930e3",
+      "environmentType": "Sandbox",
+      "environmentName": "CCL",
+      "startupObjectId": 90100,
+      "startupObjectType": "Page",
+      "breakOnError": "All",
+      "launchBrowser": true,
+      "enableLongRunningSqlStatements": true,
+      "enableSqlInformationDebugger": true,
+      "schemaUpdateMode": "ForceSync"
+    }
+  ]
+}
